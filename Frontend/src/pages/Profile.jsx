@@ -208,7 +208,7 @@ const handleInputChange = useCallback((e) => {
 
     try {
       setLoadingPassword(true);
-        await handleApiRequest("put", "/user/password", {
+        await handleApiRequest("put", "${API_URL}/api/user/password`", {
             currentPassword: passwordData.current,
             newPassword: passwordData.new,
         });
